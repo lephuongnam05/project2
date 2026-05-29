@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../nammm/nammm/nammm.csproj" />
+  <Project Path="project2.Application/project2.Application.csproj" Id="c07ef2bd-3886-45da-9ca6-b20c0ea7dc39" />
+  <Project Path="project2.Infrastructure/project2.Infrastructure.csproj" Id="a58381db-4576-4a67-9ba4-15ddd500b60f" />
+  <Project Path="project2/project2.Domain.csproj" />
+</Solution>
